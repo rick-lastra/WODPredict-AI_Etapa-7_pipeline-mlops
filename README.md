@@ -15,6 +15,17 @@ Que cualquier cambio al modelo de riesgo de sobrecarga (datos, variables, umbral
 **Contexto Profesional:**
 Iniciativa alineada al *Business Case* de UnderCover Fitness (Fase I) para reducir en 25 % la deserción de atletas por lesiones asociadas a acumulación de fatiga. El modelo recomienda y el coach decide.
 
+## 📦 Entregables Fase III
+
+- [Documento explicativo del pipeline MLOps/GitOps](docs/entregables/AL02568360_Fase_III_Pipeline_MLOps_GitOps.pdf)
+- [Documento técnico de operación](docs/entregables/AL02568360_Fase_III_Documento_Tecnico_Operacion.pdf)
+- [Presentación del video](docs/entregables/AL02568360_Fase_III_Presentacion.pdf)
+- Video: https://youtu.be/JQCxaZLcTy8
+
+<a href="https://youtu.be/JQCxaZLcTy8"><img src="https://img.youtube.com/vi/JQCxaZLcTy8/maxresdefault.jpg" width="480" alt="Video de presentación de WODPredict-AI (Fase III)"></a>
+
+El video presenta el proyecto en siete pasos (problema, valor, solución, evidencia técnica, operación, riesgos y decisiones, y resultado y aprendizaje), con demostración en vivo de la API, GitHub Actions y Azure.
+
 ## 🔁 El pipeline en una imagen
 
 ```
